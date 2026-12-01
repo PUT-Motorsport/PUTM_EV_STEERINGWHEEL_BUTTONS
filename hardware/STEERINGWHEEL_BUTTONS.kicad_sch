@@ -1,0 +1,742 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b652b05a-4e3d-4ad1-b032-18886abe7d45")
+	(paper "A4")
+	(title_block
+		(rev "${REVISION}")
+		(company "Author: Jakub Hermann")
+		(comment 1 "Reviewer:")
+	)
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 166.37 146.05) (xy 224.79 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "064ba452-f723-4c04-9279-8906c5b14ab6")
+	)
+	(bus
+		(pts
+			(xy 100.33 48.26) (xy 105.41 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "273b78c9-cd49-4546-bb95-fa9256860ac9")
+	)
+	(wire
+		(pts
+			(xy 166.37 128.27) (xy 173.99 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b524a04-32b9-49b3-ae43-f5b9f5899677")
+	)
+	(wire
+		(pts
+			(xy 173.99 82.55) (xy 173.99 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37ddc17d-b2e1-4ce6-9827-09c522491452")
+	)
+	(bus
+		(pts
+			(xy 220.98 143.51) (xy 220.98 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38d07f09-8160-4443-9fd9-67137df7fe84")
+	)
+	(wire
+		(pts
+			(xy 166.37 130.81) (xy 176.53 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e74c32f-b1a8-401d-9fdf-1fea0c70edaa")
+	)
+	(wire
+		(pts
+			(xy 110.49 128.27) (xy 135.89 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "527fd946-364a-4abf-98af-48a191a916e0")
+	)
+	(wire
+		(pts
+			(xy 152.4 55.88) (xy 163.83 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "535376fb-db24-40f2-aabd-65580050930e")
+	)
+	(wire
+		(pts
+			(xy 181.61 82.55) (xy 181.61 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5afd883c-429d-46f6-8ceb-f6c851d3b526")
+	)
+	(wire
+		(pts
+			(xy 179.07 82.55) (xy 179.07 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ce9bbfe-0fe0-4906-bb0b-29b3e154441d")
+	)
+	(bus
+		(pts
+			(xy 100.33 132.08) (xy 135.89 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64128741-6ec5-441f-bdcf-8e792197e039")
+	)
+	(wire
+		(pts
+			(xy 157.48 121.92) (xy 157.48 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d52b13c-a054-45c9-9ce4-6ffaecd32a33")
+	)
+	(wire
+		(pts
+			(xy 166.37 125.73) (xy 171.45 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6eec2c40-d12c-48a6-a52d-db125e330df7")
+	)
+	(bus
+		(pts
+			(xy 166.37 143.51) (xy 220.98 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ffec858-0441-4589-b046-071405510c1c")
+	)
+	(bus
+		(pts
+			(xy 100.33 48.26) (xy 100.33 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "807b4b6d-8a64-49ce-8d74-8ca4ca7a85ca")
+	)
+	(bus
+		(pts
+			(xy 152.4 44.45) (xy 163.83 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80a891bc-0f91-4aa5-ae9e-8f77d3c3ea7c")
+	)
+	(wire
+		(pts
+			(xy 171.45 82.55) (xy 171.45 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9387d03e-a54c-4a73-b47d-9bccce72a0d4")
+	)
+	(bus
+		(pts
+			(xy 215.9 82.55) (xy 215.9 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a08100f4-5e2a-4a65-bee3-b58b6611acbd")
+	)
+	(wire
+		(pts
+			(xy 166.37 135.89) (xy 181.61 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7cf8bcc-11f0-4e44-89d0-339ea7620ba7")
+	)
+	(bus
+		(pts
+			(xy 166.37 140.97) (xy 215.9 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abf2c1fd-bbbc-4c4f-99f8-f33e3abd310a")
+	)
+	(wire
+		(pts
+			(xy 176.53 82.55) (xy 176.53 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae3e1942-de14-43ce-9175-f99f1c021e4c")
+	)
+	(wire
+		(pts
+			(xy 110.49 95.25) (xy 110.49 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2e4975b-40ff-43dd-8023-91fd066f0f1c")
+	)
+	(wire
+		(pts
+			(xy 166.37 133.35) (xy 179.07 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6d9e8b3-258f-4075-997d-033251fff890")
+	)
+	(wire
+		(pts
+			(xy 168.91 82.55) (xy 168.91 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4625cea-6b82-4b4b-89ef-d39964d4ed93")
+	)
+	(wire
+		(pts
+			(xy 224.79 83.82) (xy 223.52 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f14bb3c6-7bf7-49f5-a690-ffe1c397a2b3")
+	)
+	(wire
+		(pts
+			(xy 224.79 146.05) (xy 224.79 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f84d1e14-8b44-47a1-ba42-2f2f5b49272c")
+	)
+	(wire
+		(pts
+			(xy 157.48 121.92) (xy 168.91 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc1ee74c-4f84-4925-a44c-05234e54c5f5")
+	)
+	(bus
+		(pts
+			(xy 220.98 83.82) (xy 219.71 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff9e3231-4f2e-4f66-9a8b-898116c39f34")
+	)
+	(sheet
+		(at 163.83 24.13)
+		(size 72.39 58.42)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "06ee12de-34b4-48b2-8d72-c3f5798725a2")
+		(property "Sheetname" "STM"
+			(at 163.83 23.4184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SWBcan.kicad_sch"
+			(at 184.912 83.312 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BTN_1" input
+			(at 181.61 82.55 270)
+			(uuid "e590b121-3bf4-47c0-b812-477fd8f03113")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN_2" input
+			(at 179.07 82.55 270)
+			(uuid "027540f6-2fa2-447a-a52a-6c59460281c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN_3" input
+			(at 176.53 82.55 270)
+			(uuid "cd83593d-4232-4d94-9f7d-b59c10998493")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN_4" input
+			(at 173.99 82.55 270)
+			(uuid "9fc0928e-0f54-4d45-b91e-00f8dc3f05cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN_5" input
+			(at 171.45 82.55 270)
+			(uuid "4fbbec7c-5a6b-4a25-b68b-efc000107527")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN_6" input
+			(at 168.91 82.55 270)
+			(uuid "05fb8a18-6d62-410e-bf55-420bc94ebc74")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAN{RX TX}" bidirectional
+			(at 163.83 44.45 180)
+			(uuid "24c97f0a-51d0-4f67-a9bb-17d695c4466b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RST" input
+			(at 223.52 82.55 270)
+			(uuid "02c48d16-ef3f-484c-97e2-827692898ce7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "STBY_CAN" output
+			(at 163.83 55.88 180)
+			(uuid "c4f54a1c-4c88-4dd9-8f44-dde41d7638cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USART{TX RX}" bidirectional
+			(at 215.9 82.55 270)
+			(uuid "c77b23d9-63ac-43f8-8051-8bd275c6b9b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{SWCLK SWDIO}" output
+			(at 219.71 82.55 270)
+			(uuid "fd3890ea-90b8-4f2d-b75b-355c4d851ad3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 135.89 124.46)
+		(size 30.48 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a")
+		(property "Sheetname" "Connectors"
+			(at 135.89 123.7484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "connectors.kicad_sch"
+			(at 135.89 150.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BTN_1" input
+			(at 166.37 135.89 0)
+			(uuid "e4dc7ad1-b388-46b3-af31-4419e68392f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BTN_2" input
+			(at 166.37 133.35 0)
+			(uuid "88e11d2a-449f-4009-be84-e2f3840f5ee3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BTN_3" input
+			(at 166.37 130.81 0)
+			(uuid "289b0a45-cd69-440b-99c8-7e02b9da086d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BTN_4" input
+			(at 166.37 128.27 0)
+			(uuid "ea4f707b-b216-4b3e-9f4b-9ab876e92f6a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BTN_5" input
+			(at 166.37 125.73 0)
+			(uuid "00d89b7d-9d25-4940-b10d-ab673355fc4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BTN_6" input
+			(at 157.48 124.46 90)
+			(uuid "30b5ea1c-86f9-482a-b193-4e890b60daf8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN_GND_ISO" output
+			(at 135.89 128.27 180)
+			(uuid "fb48e598-faaa-45ea-9130-b59f527b94e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAN{H L}" input
+			(at 135.89 132.08 180)
+			(uuid "3bd0676c-aee9-4506-996d-336a0865376a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RST" output
+			(at 166.37 146.05 0)
+			(uuid "e79b3b1a-0b1c-4d29-8b3c-c59f4f3a4933")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USART{TX RX}" bidirectional
+			(at 166.37 140.97 0)
+			(uuid "3ea3925c-8a0b-4a37-a062-a2b9d5084311")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{SWCLK SWDIO}" bidirectional
+			(at 166.37 143.51 0)
+			(uuid "63dc279b-2625-44bb-a7c1-c4f7ee28f928")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 105.41 35.56)
+		(size 46.99 59.69)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1ff660dd-b9ee-4aed-8535-e82b954f7795")
+		(property "Sheetname" "CAN"
+			(at 105.41 34.8484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CAN.kicad_sch"
+			(at 105.41 95.8346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CAN_GND_ISO" input
+			(at 110.49 95.25 270)
+			(uuid "112ecf6e-fe29-4268-a711-11babcdda1d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAN{L H}" bidirectional
+			(at 105.41 48.26 180)
+			(uuid "6722e0a7-6a15-4573-8a80-f827ad20ee0c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAN{RX TX}" bidirectional
+			(at 152.4 44.45 0)
+			(uuid "82582e7b-6dd5-46b0-b6da-cb9248f107bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STBY_CAN" input
+			(at 152.4 55.88 0)
+			(uuid "7fedb768-9ec1-4c18-99e8-68422dcf430f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 19.05)
+		(size 69.85 39.37)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4fe6859e-f439-45dd-bae3-ea79952c9723")
+		(property "Sheetname" "Power"
+			(at 22.86 18.3384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "POWER.kicad_sch"
+			(at 22.86 59.0046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
