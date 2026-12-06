@@ -2314,7 +2314,7 @@
 		(uuid "43003102-dafc-4e5d-a39a-0bcac4e42b5b")
 	)
 	(rectangle
-		(start 27.94 25.4)
+		(start 27.94 22.86)
 		(end 118.11 140.97)
 		(stroke
 			(width 0)
@@ -2394,22 +2394,40 @@
 		(uuid "ef89a0a2-066e-42e1-b918-37ff4c74c5b8")
 	)
 	(junction
+		(at 102.87 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "010f1650-0904-40f0-b33a-9d07d9ea72bc")
+	)
+	(junction
 		(at 194.31 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0a20a38d-7345-4809-8fe2-ae79a3c2f21d")
 	)
 	(junction
-		(at 77.47 83.82)
+		(at 54.61 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "42c652c4-c888-459e-ac62-2a2544a61d1e")
+		(uuid "148a1d86-8904-463f-be2b-82795876c90c")
 	)
 	(junction
-		(at 71.12 38.1)
+		(at 46.99 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "43b64884-2c99-45ae-87ee-4021e8e3ffa5")
+		(uuid "27b09cb3-7114-4ee0-a031-b50641f2d40e")
+	)
+	(junction
+		(at 82.55 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "319d8193-8efb-4502-a5ee-405183e63b46")
+	)
+	(junction
+		(at 49.53 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3fec7dc2-6482-41e5-988b-81d33ee24778")
 	)
 	(junction
 		(at 102.87 121.92)
@@ -2418,52 +2436,16 @@
 		(uuid "44dd82ee-d960-47f4-97a9-6c6bf52a2bee")
 	)
 	(junction
-		(at 91.44 38.1)
+		(at 52.07 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5439b189-d19c-42d9-a4a8-f876238afaa2")
-	)
-	(junction
-		(at 97.79 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5e49294b-fbab-407f-9bf2-e184066cea74")
+		(uuid "480bf96b-cfd9-47f9-ad5b-1e42b2fd7e67")
 	)
 	(junction
 		(at 82.55 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6489545e-f69a-40a6-bf1e-ebbd100340d1")
-	)
-	(junction
-		(at 80.01 102.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6ed3f2c4-08e7-4142-bd5d-095c94894248")
-	)
-	(junction
-		(at 100.33 102.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "71c1dd34-30ae-4ee4-a3b5-2aee40e3fb3f")
-	)
-	(junction
-		(at 46.99 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "76ed4664-7b37-4011-b044-d8a9610278f8")
-	)
-	(junction
-		(at 67.31 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7a6b1176-2c11-4a8b-be9e-d2f34d5a52cf")
-	)
-	(junction
-		(at 64.77 53.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "87b6bd65-9d97-4614-81d1-37ae504d6be3")
+		(uuid "8118a64a-a080-4ae0-a4bd-d48b30c960ef")
 	)
 	(junction
 		(at 194.31 54.61)
@@ -2472,14 +2454,72 @@
 		(uuid "8ec22d96-c858-448f-bb59-6a526eb6c663")
 	)
 	(junction
-		(at 44.45 53.34)
+		(at 82.55 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "bd4d80c6-8cec-4c3b-9e52-a0b49a20a148")
+		(uuid "8f76ae0b-147a-43f4-bf25-b2ea2b75aeb7")
+	)
+	(junction
+		(at 44.45 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "94634cb2-19f3-4619-ad53-b751bf69b54f")
+	)
+	(junction
+		(at 102.87 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9cc993ba-e6b5-4990-8e71-0aea125e7b97")
+	)
+	(junction
+		(at 82.55 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b949532e-22ca-4f0a-aefb-ab0ff27c2551")
+	)
+	(junction
+		(at 102.87 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b9ef6ada-c827-498a-8310-e643edab85e3")
+	)
+	(junction
+		(at 49.53 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bca9bea0-bed2-47ce-9939-5db4c52b937d")
+	)
+	(junction
+		(at 82.55 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d87b5f9a-4a41-4537-9ae5-c50e6a4b2a8c")
+	)
+	(junction
+		(at 82.55 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e1ef5051-4520-45c3-9627-d78bd6f530e8")
+	)
+	(junction
+		(at 102.87 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e4c96665-25e0-49ec-85dc-db5c087b060a")
+	)
+	(junction
+		(at 102.87 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fa750434-ebfc-4525-b75f-34d513f3a050")
 	)
 	(no_connect
 		(at 209.55 41.91)
 		(uuid "22173330-8a23-4139-94d5-83cd55df8047")
+	)
+	(no_connect
+		(at 44.45 111.76)
+		(uuid "32d51112-e8b6-4ec9-8680-c5a5c1e92281")
 	)
 	(no_connect
 		(at 209.55 52.07)
@@ -2492,6 +2532,18 @@
 	(no_connect
 		(at 232.41 49.53)
 		(uuid "a046ef4d-5cd1-42e0-85b0-fa9b433bd095")
+	)
+	(no_connect
+		(at 46.99 111.76)
+		(uuid "b34d85c4-491c-48b5-8721-c955437b64b6")
+	)
+	(no_connect
+		(at 54.61 55.88)
+		(uuid "b9859e0e-cca0-4cff-9274-22ad24144fc4")
+	)
+	(no_connect
+		(at 52.07 55.88)
+		(uuid "ba7abfb9-2020-493f-aed1-8e0613f8561e")
 	)
 	(no_connect
 		(at 232.41 52.07)
@@ -2573,13 +2625,13 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 102.87) (xy 80.01 129.54)
+			(xy 43.18 45.72) (xy 44.45 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "03cdeecd-2b31-4c94-8234-945d98ced477")
+		(uuid "01ffc207-146a-4706-b895-6ad4d1d81ed4")
 	)
 	(wire
 		(pts
@@ -2653,93 +2705,43 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 53.34) (xy 52.07 53.34)
+			(xy 102.87 68.58) (xy 109.22 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1cdd4c74-8ef1-4f79-b848-34a18303486f")
+		(uuid "2328f6b1-64ec-40c4-a78f-491ea72132fd")
 	)
 	(wire
 		(pts
-			(xy 102.87 129.54) (xy 102.87 133.35)
+			(xy 102.87 50.8) (xy 102.87 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1e2cbdab-2874-4e50-93da-f48c0f4e29be")
+		(uuid "2485f1f4-32b8-490d-8703-7dfedec33fb9")
 	)
 	(wire
 		(pts
-			(xy 91.44 38.1) (xy 97.79 38.1)
+			(xy 72.39 86.36) (xy 82.55 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "227a90c7-f238-4829-979d-2f9dea6210b2")
+		(uuid "2c98f1eb-89f7-47ad-acf4-c56de723024b")
 	)
 	(wire
 		(pts
-			(xy 90.17 83.82) (xy 97.79 83.82)
+			(xy 49.53 66.04) (xy 49.53 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "28d1be0b-3c35-4e52-aac7-31de67cccaba")
-	)
-	(wire
-		(pts
-			(xy 46.99 69.85) (xy 46.99 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b67431a-b00d-434b-b92b-f77d696d9645")
-	)
-	(wire
-		(pts
-			(xy 77.47 83.82) (xy 85.09 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37ed1d84-cdf2-4c06-b4bc-121630b3275d")
-	)
-	(wire
-		(pts
-			(xy 67.31 69.85) (xy 73.66 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3be9015a-896c-4fc9-8102-702be2fcde73")
-	)
-	(wire
-		(pts
-			(xy 97.79 83.82) (xy 97.79 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3de23d93-e698-48bf-890a-618b60011268")
-	)
-	(wire
-		(pts
-			(xy 59.69 69.85) (xy 67.31 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e56d686-e158-49fe-a60e-8a0ae436bb4d")
+		(uuid "3d949eff-0a7c-4fb7-aaf3-0d7f5d70b711")
 	)
 	(wire
 		(pts
@@ -2753,6 +2755,56 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 53.34) (xy 49.53 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41356076-289d-41ef-a65f-8389ea8cae8c")
+	)
+	(wire
+		(pts
+			(xy 54.61 106.68) (xy 54.61 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4275d214-6f9e-401c-9d8d-7e5ab74f8a9e")
+	)
+	(wire
+		(pts
+			(xy 102.87 93.98) (xy 102.87 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42e0770d-aab2-4eab-8d05-65047d7c7d57")
+	)
+	(wire
+		(pts
+			(xy 102.87 50.8) (xy 109.22 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "433224ea-3d1f-4263-918f-da32226f6e15")
+	)
+	(wire
+		(pts
+			(xy 72.39 34.29) (xy 72.39 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4722e106-d42c-4d8a-8cb4-d7b8f2bd7725")
+	)
+	(wire
+		(pts
 			(xy 196.85 113.03) (xy 196.85 110.49)
 		)
 		(stroke
@@ -2763,17 +2815,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 53.34) (xy 64.77 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48365cc9-b69b-4344-b262-f5677501d424")
-	)
-	(wire
-		(pts
-			(xy 92.71 102.87) (xy 100.33 102.87)
+			(xy 95.25 104.14) (xy 102.87 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2793,6 +2835,16 @@
 	)
 	(wire
 		(pts
+			(xy 82.55 50.8) (xy 90.17 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ac1a2b0-0c52-495c-a524-efb116557fce")
+	)
+	(wire
+		(pts
 			(xy 143.51 54.61) (xy 143.51 46.99)
 		)
 		(stroke
@@ -2800,6 +2852,36 @@
 			(type default)
 		)
 		(uuid "4bce0204-88b0-4a93-9090-7301bc5c9282")
+	)
+	(wire
+		(pts
+			(xy 102.87 34.29) (xy 102.87 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cf3949b-8e08-4919-b227-a40f3f16df2d")
+	)
+	(wire
+		(pts
+			(xy 46.99 50.8) (xy 82.55 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d2800eb-1927-4686-a176-fd6629bea294")
+	)
+	(wire
+		(pts
+			(xy 44.45 48.26) (xy 44.45 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4db6f454-7a6a-4259-8b16-b87972d5ad55")
 	)
 	(bus
 		(pts
@@ -2823,13 +2905,13 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 38.1) (xy 71.12 38.1)
+			(xy 72.39 86.36) (xy 72.39 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "60583f39-1cee-48a3-bc93-efd492278322")
+		(uuid "6195480a-5931-487c-abe9-150578f33860")
 	)
 	(wire
 		(pts
@@ -2840,6 +2922,56 @@
 			(type default)
 		)
 		(uuid "675b6cbd-ef71-4a55-9f6c-c27dcedf13db")
+	)
+	(wire
+		(pts
+			(xy 72.39 121.92) (xy 82.55 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68208ed2-3dd8-4133-a54a-929c4bf88ba8")
+	)
+	(wire
+		(pts
+			(xy 102.87 129.54) (xy 102.87 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "685e0068-6302-474a-a307-b13ae1c14cf3")
+	)
+	(wire
+		(pts
+			(xy 49.53 121.92) (xy 49.53 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "693a3e08-84ed-439e-8095-241141e0e4a6")
+	)
+	(wire
+		(pts
+			(xy 54.61 106.68) (xy 72.39 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6be47da2-fcef-4688-b81f-5ca5ac2fad5b")
+	)
+	(wire
+		(pts
+			(xy 46.99 50.8) (xy 46.99 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c9933de-099c-4fc2-8aaf-1956d0c9c96b")
 	)
 	(wire
 		(pts
@@ -2860,16 +2992,6 @@
 			(type default)
 		)
 		(uuid "764f81af-ff44-4d31-b1fd-ee2a0d220094")
-	)
-	(wire
-		(pts
-			(xy 83.82 38.1) (xy 91.44 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7676ddd7-3ed8-4811-a588-6a0aa2075abb")
 	)
 	(wire
 		(pts
@@ -2903,7 +3025,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 110.49) (xy 100.33 113.03)
+			(xy 102.87 111.76) (xy 102.87 113.03)
 		)
 		(stroke
 			(width 0)
@@ -2913,13 +3035,23 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 93.98) (xy 39.37 99.06)
+			(xy 102.87 86.36) (xy 109.22 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7f5f0753-bc6d-441b-b21d-f3000536a3bf")
+		(uuid "813c74c6-33c4-4339-91c1-c717975953dc")
+	)
+	(wire
+		(pts
+			(xy 72.39 68.58) (xy 82.55 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82bcc76c-6dd3-4127-a05d-c11d6d635688")
 	)
 	(wire
 		(pts
@@ -2943,23 +3075,13 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 53.34) (xy 44.45 99.06)
+			(xy 95.25 34.29) (xy 102.87 34.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "88cab6dd-f1d8-4733-ab4a-b9b53894b39f")
-	)
-	(wire
-		(pts
-			(xy 82.55 121.92) (xy 82.55 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a1d8d61-7736-4f60-9b89-a365461f1962")
+		(uuid "84c9aeac-525a-4a76-9315-80b0bfc91ca4")
 	)
 	(wire
 		(pts
@@ -2973,6 +3095,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 101.6) (xy 72.39 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cdf2721-fd9b-460e-8d59-a2dc9ad9dbe1")
+	)
+	(wire
+		(pts
 			(xy 194.31 54.61) (xy 209.55 54.61)
 		)
 		(stroke
@@ -2983,13 +3115,53 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 91.44) (xy 97.79 93.98)
+			(xy 102.87 41.91) (xy 102.87 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8efedf14-3ef1-4767-a3d9-0ebf83fc1b52")
+		(uuid "90479470-8ef9-4a42-96f3-3074fa8ccb6f")
+	)
+	(wire
+		(pts
+			(xy 52.07 104.14) (xy 82.55 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "918f766e-9c1a-48d7-a221-e79421f9fd4b")
+	)
+	(wire
+		(pts
+			(xy 95.25 50.8) (xy 102.87 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92f36661-4c71-4fb6-ae1a-aa5b9eb53e89")
+	)
+	(wire
+		(pts
+			(xy 44.45 40.64) (xy 44.45 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94854ecc-22f1-4d3c-8328-88b269247f14")
+	)
+	(wire
+		(pts
+			(xy 45.72 101.6) (xy 49.53 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95aae852-7392-45c6-8e68-fabae25f03da")
 	)
 	(bus
 		(pts
@@ -3013,17 +3185,57 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 83.82) (xy 77.47 129.54)
+			(xy 95.25 86.36) (xy 102.87 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9fe5e19d-3411-4a85-bcc1-9380b728553c")
+		(uuid "9f77ff15-5168-4d26-a8a4-fbba17de6561")
 	)
 	(wire
 		(pts
-			(xy 80.01 102.87) (xy 87.63 102.87)
+			(xy 102.87 68.58) (xy 102.87 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a11e587a-ff36-4036-a299-7c91d1276acf")
+	)
+	(wire
+		(pts
+			(xy 102.87 76.2) (xy 102.87 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1591b96-e5f8-4fbf-b22f-0d768af1fdc7")
+	)
+	(wire
+		(pts
+			(xy 49.53 53.34) (xy 49.53 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a385d47a-79fb-4c9f-8425-06b0c5b6398e")
+	)
+	(wire
+		(pts
+			(xy 95.25 68.58) (xy 102.87 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a72c8a6a-d723-460d-ae17-05348f020e4f")
+	)
+	(wire
+		(pts
+			(xy 82.55 104.14) (xy 90.17 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3033,13 +3245,13 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 38.1) (xy 91.44 40.64)
+			(xy 102.87 104.14) (xy 109.22 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ad5d32ce-6d6f-4890-9380-7fc196b206c3")
+		(uuid "ab40b4ce-5dbf-4543-8c88-17085145428e")
 	)
 	(wire
 		(pts
@@ -3053,6 +3265,26 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 48.26) (xy 44.45 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b279d550-2b26-4e82-919a-d22326dcd46c")
+	)
+	(wire
+		(pts
+			(xy 72.39 53.34) (xy 72.39 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2cd70ea-64ae-4950-9287-d0a75152f776")
+	)
+	(wire
+		(pts
 			(xy 181.61 54.61) (xy 194.31 54.61)
 		)
 		(stroke
@@ -3063,13 +3295,23 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 69.85) (xy 54.61 69.85)
+			(xy 72.39 34.29) (xy 82.55 34.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b35af2d4-1b94-47b8-b580-7b07aca5c768")
+		(uuid "b36ceefa-91fb-4ec7-b78b-7d708f967757")
+	)
+	(wire
+		(pts
+			(xy 49.53 101.6) (xy 49.53 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b37dcef5-a3a4-4bfa-913e-5f631f26a0d0")
 	)
 	(bus
 		(pts
@@ -3083,27 +3325,17 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 77.47) (xy 67.31 80.01)
+			(xy 45.72 106.68) (xy 54.61 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b46b3a41-a706-40e5-8f7f-1c58a4720713")
+		(uuid "b4826102-f15f-45c0-ad19-14a1b5f5f8fb")
 	)
 	(wire
 		(pts
-			(xy 97.79 83.82) (xy 104.14 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b62a04d9-3f78-467b-9d34-956d87258100")
-	)
-	(wire
-		(pts
-			(xy 100.33 102.87) (xy 100.33 105.41)
+			(xy 102.87 104.14) (xy 102.87 106.68)
 		)
 		(stroke
 			(width 0)
@@ -3120,16 +3352,6 @@
 			(type default)
 		)
 		(uuid "b96db159-6bdf-427b-9b0d-b1f611220c6e")
-	)
-	(wire
-		(pts
-			(xy 71.12 38.1) (xy 78.74 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bac30ef9-0cef-4f3b-9198-e27919d94e79")
 	)
 	(bus
 		(pts
@@ -3183,13 +3405,13 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 38.1) (xy 41.91 99.06)
+			(xy 82.55 68.58) (xy 90.17 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c77ff210-9a09-4178-aeae-19554f5bdad2")
+		(uuid "c55baf4e-5c16-4d87-8daa-576b281a04b9")
 	)
 	(wire
 		(pts
@@ -3213,6 +3435,16 @@
 	)
 	(wire
 		(pts
+			(xy 82.55 34.29) (xy 90.17 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca4aa7ac-5a4f-4676-b5b5-7432b671b96f")
+	)
+	(wire
+		(pts
 			(xy 138.43 41.91) (xy 163.83 41.91)
 		)
 		(stroke
@@ -3220,6 +3452,16 @@
 			(type default)
 		)
 		(uuid "cbd2cb44-7b06-43c1-9fbc-27257b1fbf67")
+	)
+	(wire
+		(pts
+			(xy 44.45 48.26) (xy 72.39 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd484a53-a5c2-4476-b0b7-f463124cebc1")
 	)
 	(bus
 		(pts
@@ -3230,6 +3472,16 @@
 			(type default)
 		)
 		(uuid "cd6288bd-a4ec-4b05-a756-92ce7661951b")
+	)
+	(wire
+		(pts
+			(xy 102.87 86.36) (xy 102.87 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0d3435f-2d04-42d2-8589-cecbadd648b2")
 	)
 	(wire
 		(pts
@@ -3263,16 +3515,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 53.34) (xy 64.77 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7495803-f6b0-499d-b632-3638be30a236")
-	)
-	(wire
-		(pts
 			(xy 237.49 107.95) (xy 237.49 101.6)
 		)
 		(stroke
@@ -3293,13 +3535,33 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 45.72) (xy 91.44 46.99)
+			(xy 102.87 34.29) (xy 109.22 34.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dd8b59a6-d01e-4c08-9be8-2d39164d6a14")
+		(uuid "da1611f9-c1ca-431e-a870-4401ca1c81d1")
+	)
+	(wire
+		(pts
+			(xy 72.39 106.68) (xy 72.39 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd7db1a6-ac6c-4ee8-8401-f5c620c45475")
+	)
+	(wire
+		(pts
+			(xy 82.55 86.36) (xy 90.17 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e368a785-e426-4c93-8643-5483eadf3ba1")
 	)
 	(bus
 		(pts
@@ -3323,23 +3585,23 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 93.98) (xy 39.37 93.98)
+			(xy 43.18 50.8) (xy 46.99 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e5aa8f44-963c-4602-af77-545cfddd8062")
+		(uuid "e47d37ab-24c1-4deb-984d-8bc6a99af747")
 	)
 	(wire
 		(pts
-			(xy 67.31 69.85) (xy 67.31 72.39)
+			(xy 49.53 53.34) (xy 72.39 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e99403bb-b475-4860-ae7c-355ff265c7f2")
+		(uuid "ea61a9bc-96e7-45d0-914d-b05b0ce06d91")
 	)
 	(wire
 		(pts
@@ -3363,13 +3625,13 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 102.87) (xy 106.68 102.87)
+			(xy 45.72 104.14) (xy 52.07 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f3972f1f-06d3-4200-a700-809264217025")
+		(uuid "eea6b8f9-1a5d-4478-abe9-b77a5dddbb5f")
 	)
 	(wire
 		(pts
@@ -3383,23 +3645,23 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 60.96) (xy 64.77 62.23)
+			(xy 52.07 104.14) (xy 52.07 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fd99f203-f4cd-4cb8-91f2-3f1af19fa5b4")
+		(uuid "f8fb0141-3d53-4819-8872-5f447b7e0fa3")
 	)
 	(wire
 		(pts
-			(xy 64.77 53.34) (xy 71.12 53.34)
+			(xy 102.87 58.42) (xy 102.87 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fe209e70-66d3-4826-9ee8-5dfca893e4e7")
+		(uuid "fcf97c2a-c49a-4423-ab7e-c2a4a7ef1d55")
 	)
 	(wire
 		(pts
@@ -3565,7 +3827,7 @@
 	)
 	(hierarchical_label "BTN_2"
 		(shape input)
-		(at 106.68 102.87 0)
+		(at 109.22 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3578,7 +3840,7 @@
 	)
 	(hierarchical_label "BTN_5"
 		(shape input)
-		(at 71.12 53.34 0)
+		(at 109.22 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3626,7 +3888,7 @@
 	)
 	(hierarchical_label "BTN_6"
 		(shape input)
-		(at 97.79 38.1 0)
+		(at 109.22 34.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3663,7 +3925,7 @@
 	)
 	(hierarchical_label "BTN_4"
 		(shape input)
-		(at 73.66 69.85 0)
+		(at 109.22 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3676,7 +3938,7 @@
 	)
 	(hierarchical_label "BTN_3"
 		(shape input)
-		(at 104.14 83.82 0)
+		(at 109.22 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3689,7 +3951,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 102.87 133.35 0)
+		(at 102.87 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3698,9 +3960,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "187f6b9f-7a4e-4589-a916-88434c8f9f00")
-		(property "Reference" "#PWR06"
-			(at 102.87 139.7 0)
+		(uuid "0d1943b2-f317-4463-96ce-fe35a764f10b")
+		(property "Reference" "#PWR033"
+			(at 102.87 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3711,7 +3973,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 102.87 138.43 0)
+			(at 102.87 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3721,7 +3983,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 102.87 133.35 0)
+			(at 102.87 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3732,7 +3994,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 133.35 0)
+			(at 102.87 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3743,7 +4005,163 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 102.87 133.35 0)
+			(at 102.87 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c32a4244-df58-4553-bf0b-27456b33da4f")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 102.87 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0d52f59d-e08b-436c-8e3c-878efca9b340")
+		(property "Reference" "#PWR031"
+			(at 102.87 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 102.87 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 102.87 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 102.87 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b5776866-dd00-4524-a3fa-ebce36ff4ada")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 102.87 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "187f6b9f-7a4e-4589-a916-88434c8f9f00")
+		(property "Reference" "#PWR06"
+			(at 102.87 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 102.87 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 102.87 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 102.87 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3766,8 +4184,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 71.12 35.56 0)
+		(lib_id "Device:C_Small")
+		(at 102.87 73.66 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3776,31 +4194,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "1c786ba5-f44b-453d-b93e-ab745f7ffea4")
-		(property "Reference" "R19"
-			(at 73.66 34.2899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 73.66 36.8299 0)
+		(uuid "1c152383-9e5d-46e1-8c08-06225bc162bf")
+		(property "Reference" "C9"
+			(at 105.41 72.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 71.12 35.56 0)
+		(property "Value" "100n"
+			(at 105.41 74.9299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 102.87 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3810,8 +4228,99 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 71.12 35.56 0)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/TAIYO_YUDEN_03-08-2024_MAJCU168BB7104KTEA01_SS.pdf"
+			(at 102.87 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 102.87 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/TAIYO-YUDEN/MAJCU168BB7104KTEA01?qs=ZcfC38r4PovJ4zMRJqa98Q%3D%3D "
+			(at 102.87 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "131e5045-9ff0-43be-91c7-9ddfc119a67b")
+		)
+		(pin "2"
+			(uuid "7c5a37ff-f24e-4f04-b719-07419ebfa826")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 92.71 86.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1fee032b-a2df-493e-be62-9e9df10a0f57")
+		(property "Reference" "R9"
+			(at 92.71 81.28 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 92.71 83.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 92.71 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf?_gl=1*r53b96*_gcl_au*MTU0NDA3MzI3Ni4xNzk2MzMwMDExLjEyMjk4MTAwNTYuMTc5NjU5NTAwOC4xNzk2NTk1MDA4*_ga*Njk3NDQ5NzUyLjE3OTYzMzAwMTE.*_ga_15W4STQT4T*czE3OTY1OTMyOTYkbzMkZzEkdDE3OTY1OTUwOTckajYwJGwwJGgw"
+			(at 92.71 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3822,7 +4331,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 71.12 35.56 0)
+			(at 92.71 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3832,176 +4341,27 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "5aaec2cb-a1d7-4961-bfed-8fb30fe279cc")
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/603-RC0603FR-0710KL"
+			(at 92.71 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
-			(uuid "51520eaa-9c00-478b-98b7-abcb798ae951")
-		)
-		(instances
-			(project "STEERINGWHEEL_BUTTONS"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "R19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 97.79 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1e9f0806-8c4b-435b-861e-84d1a073675d")
-		(property "Reference" "#PWR034"
-			(at 97.79 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 97.79 99.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 97.79 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.79 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 97.79 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(uuid "d842adc9-21ce-4e7f-a009-61fe402c22e2")
 		)
 		(pin "1"
-			(uuid "e907661a-c80c-41e5-b4ac-5c2aa45ba372")
+			(uuid "cbdfd664-a0c0-4a3e-9ec5-e0099914b0c1")
 		)
 		(instances
 			(project "STEERINGWHEEL_BUTTONS"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "#PWR034")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 44.45 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1fcb3402-bfbf-4d38-9a68-17c6239b6a06")
-		(property "Reference" "R17"
-			(at 46.99 49.5299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 46.99 52.0699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 44.45 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 44.45 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 44.45 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cbb6ca9d-3e5e-4a9d-b24d-6cfc1ba7323d")
-		)
-		(pin "2"
-			(uuid "5877b92a-a2f3-462f-a1fb-18624bae07f3")
-		)
-		(instances
-			(project "STEERINGWHEEL_BUTTONS"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "R17")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -4017,7 +4377,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "22dc861e-8ded-4464-b323-b23ffed28462")
 		(property "Reference" "#PWR02"
 			(at 82.55 120.65 0)
@@ -4031,7 +4390,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 82.55 111.76 0)
+			(at 82.042 112.776 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4086,8 +4445,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 100.33 113.03 0)
+		(lib_id "power:+3V3")
+		(at 82.55 29.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4095,10 +4454,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "265d6d78-f0cc-4279-9d22-956f0380a06a")
-		(property "Reference" "#PWR035"
-			(at 100.33 119.38 0)
+		(uuid "2384fd9d-4c06-4c88-b363-b220ac01a330")
+		(property "Reference" "#PWR030"
+			(at 82.55 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4108,8 +4466,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 100.33 118.11 0)
+		(property "Value" "+3V3"
+			(at 82.296 25.146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4119,7 +4477,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 113.03 0)
+			(at 82.55 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4130,7 +4488,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 113.03 0)
+			(at 82.55 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4140,8 +4498,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 100.33 113.03 0)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 82.55 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4152,12 +4510,196 @@
 			)
 		)
 		(pin "1"
-			(uuid "978bec83-f08a-4455-aa01-3e97760bdaba")
+			(uuid "5bc0e6ff-4ee1-4dcc-be0f-dee92f160a6b")
 		)
 		(instances
 			(project "STEERINGWHEEL_BUTTONS"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "#PWR035")
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 102.87 55.88 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2603c55e-6e65-4ac3-a0b6-a2f09698ca64")
+		(property "Reference" "C10"
+			(at 105.41 54.6099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100n"
+			(at 105.41 57.1499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 102.87 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/TAIYO_YUDEN_03-08-2024_MAJCU168BB7104KTEA01_SS.pdf"
+			(at 102.87 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 102.87 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/TAIYO-YUDEN/MAJCU168BB7104KTEA01?qs=ZcfC38r4PovJ4zMRJqa98Q%3D%3D "
+			(at 102.87 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7bf0e006-76ab-4770-90be-f49679ddb90a")
+		)
+		(pin "2"
+			(uuid "92b76fc1-f1e5-4f65-b2c1-dc192608b305")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 92.71 68.58 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "284feee0-6869-417d-a7a1-fe6f384f9256")
+		(property "Reference" "R16"
+			(at 92.71 63.5 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 92.71 66.04 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 92.71 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf?_gl=1*r53b96*_gcl_au*MTU0NDA3MzI3Ni4xNzk2MzMwMDExLjEyMjk4MTAwNTYuMTc5NjU5NTAwOC4xNzk2NTk1MDA4*_ga*Njk3NDQ5NzUyLjE3OTYzMzAwMTE.*_ga_15W4STQT4T*czE3OTY1OTMyOTYkbzMkZzEkdDE3OTY1OTUwOTckajYwJGwwJGgw"
+			(at 92.71 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 92.71 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/603-RC0603FR-0710KL"
+			(at 92.71 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a2b2cafd-69d6-4cd6-aebd-2b3e9c421cce")
+		)
+		(pin "1"
+			(uuid "c3791586-1623-46e9-9545-6b987f2b2891")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -4197,7 +4739,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 102.87 127 0)
 			(hide yes)
 			(show_name no)
@@ -4208,7 +4750,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/TAIYO_YUDEN_03-08-2024_MAJCU168BB7104KTEA01_SS.pdf"
 			(at 102.87 127 0)
 			(hide yes)
 			(show_name no)
@@ -4221,6 +4763,17 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 102.87 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/TAIYO-YUDEN/MAJCU168BB7104KTEA01?qs=ZcfC38r4PovJ4zMRJqa98Q%3D%3D "
+			(at 102.87 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4325,8 +4878,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 90.17 102.87 90)
+		(lib_id "power:GND")
+		(at 102.87 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4335,19 +4888,20 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "32821170-5934-4c55-8c0f-63fcd2ae15cf")
-		(property "Reference" "R7"
-			(at 90.17 97.79 90)
+		(uuid "305b8f8e-e2a4-491e-bb9a-c094c3b93194")
+		(property "Reference" "#PWR034"
+			(at 102.87 66.04 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.016 1.016)
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "10k"
-			(at 90.17 100.33 90)
+		(property "Value" "GND"
+			(at 102.87 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4357,7 +4911,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 90.17 102.87 0)
+			(at 102.87 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4368,7 +4922,86 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 102.87 0)
+			(at 102.87 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 102.87 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53740b6e-7ac1-4bcc-9915-310a56d2e254")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 82.55 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "31ce5879-f03b-42bc-be24-92834ac222f3")
+		(property "Reference" "R10"
+			(at 85.09 64.7699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 85.09 67.3099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 82.55 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf?_gl=1*r53b96*_gcl_au*MTU0NDA3MzI3Ni4xNzk2MzMwMDExLjEyMjk4MTAwNTYuMTc5NjU5NTAwOC4xNzk2NTk1MDA4*_ga*Njk3NDQ5NzUyLjE3OTYzMzAwMTE.*_ga_15W4STQT4T*czE3OTY1OTMyOTYkbzMkZzEkdDE3OTY1OTUwOTckajYwJGwwJGgw"
+			(at 82.55 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4379,7 +5012,109 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 90.17 102.87 0)
+			(at 82.55 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/603-RC0603FR-0710KL"
+			(at 82.55 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5de040b1-f545-4e2d-a14d-5af649750562")
+		)
+		(pin "2"
+			(uuid "35b6a27c-3e31-44b8-b1da-7bceab7cd799")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 92.71 104.14 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "32821170-5934-4c55-8c0f-63fcd2ae15cf")
+		(property "Reference" "R7"
+			(at 92.71 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 92.71 101.6 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 92.71 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf?_gl=1*r53b96*_gcl_au*MTU0NDA3MzI3Ni4xNzk2MzMwMDExLjEyMjk4MTAwNTYuMTc5NjU5NTAwOC4xNzk2NTk1MDA4*_ga*Njk3NDQ5NzUyLjE3OTYzMzAwMTE.*_ga_15W4STQT4T*czE3OTY1OTMyOTYkbzMkZzEkdDE3OTY1OTUwOTckajYwJGwwJGgw"
+			(at 92.71 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 92.71 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/603-RC0603FR-0710KL"
+			(at 92.71 104.14 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4399,328 +5134,6 @@
 			(project "STEERINGWHEEL_BUTTONS"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
 					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 67.31 80.01 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "32a43c07-6231-45bd-a6b2-8a995fec7c9e")
-		(property "Reference" "#PWR033"
-			(at 67.31 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 67.31 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 67.31 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 67.31 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 67.31 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8e4b015d-86b9-43a7-86aa-eac5f13bafa8")
-		)
-		(instances
-			(project "STEERINGWHEEL_BUTTONS"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "#PWR033")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 91.44 43.18 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "33444696-026c-43ec-9855-c1aeb6adc08d")
-		(property "Reference" "C11"
-			(at 93.98 41.9099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100n"
-			(at 93.98 44.4499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 91.44 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 91.44 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "887be4ac-8cc8-41b3-9c60-1018b00f08dc")
-		)
-		(pin "2"
-			(uuid "44cd96e0-281a-48d2-835b-a330bd0180ed")
-		)
-		(instances
-			(project "STEERINGWHEEL_BUTTONS"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "C11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 54.61 53.34 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3411cc91-b5b6-4a0e-a8f1-5263860e1f10")
-		(property "Reference" "R18"
-			(at 54.61 48.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 54.61 50.8 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 54.61 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 54.61 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 54.61 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "79ec075d-9175-4972-910a-b9820d1cf96b")
-		)
-		(pin "1"
-			(uuid "7d3fb232-6b00-462b-92ba-f5da66e35bbd")
-		)
-		(instances
-			(project "STEERINGWHEEL_BUTTONS"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "R18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 64.77 58.42 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "36ef9944-33f4-4dbe-ae92-32d1139c16dd")
-		(property "Reference" "C10"
-			(at 67.31 57.1499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100n"
-			(at 67.31 59.6899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 64.77 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 64.77 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 64.77 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b9f8e9be-fb20-44f0-8de0-8da3cdf52b81")
-		)
-		(pin "2"
-			(uuid "ea19ecfc-65a1-41be-8d11-f0431d8322c2")
-		)
-		(instances
-			(project "STEERINGWHEEL_BUTTONS"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -4955,330 +5368,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 57.15 69.85 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "41ba03b0-250a-4b88-a33c-e62d8e53824b")
-		(property "Reference" "R16"
-			(at 57.15 64.77 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 57.15 67.31 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 57.15 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 57.15 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5e5eb0b1-d802-4ce5-8977-90de10728c14")
-		)
-		(pin "1"
-			(uuid "60b7b250-8f1b-42c2-94fd-e48b3f59ec37")
-		)
-		(instances
-			(project "STEERINGWHEEL_BUTTONS"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "R16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 77.47 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "456a5bc7-6d7c-40cb-98f5-92f7b25a5f7b")
-		(property "Reference" "#PWR025"
-			(at 77.47 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 77.47 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 77.47 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 77.47 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ef3a9305-483b-45ee-a432-55052e5db5b7")
-		)
-		(instances
-			(project "STEERINGWHEEL_BUTTONS"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "#PWR025")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 46.99 67.31 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4cd8980b-38f7-4d7b-8cb2-54aefe2319d4")
-		(property "Reference" "R10"
-			(at 49.53 66.0399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 49.53 68.5799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 46.99 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 46.99 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 46.99 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4ec8195b-e831-4c88-aa8f-fb24edc28a5d")
-		)
-		(pin "2"
-			(uuid "a9c3d06a-88d9-45a0-bff7-ba10e875facd")
-		)
-		(instances
-			(project "STEERINGWHEEL_BUTTONS"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 77.47 81.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "50548011-72f1-4a57-b4f9-26f637812233")
-		(property "Reference" "R8"
-			(at 80.01 80.0099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 80.01 82.5499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 77.47 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 77.47 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0b0f31d4-4235-4ada-8e57-fe10bbfbf3d9")
-		)
-		(pin "2"
-			(uuid "4a625317-4ec5-47d2-8d54-bdb812a7bb8e")
-		)
-		(instances
-			(project "STEERINGWHEEL_BUTTONS"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
-		(at 67.31 74.93 180)
+		(at 102.87 91.44 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5287,9 +5378,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5ae5e998-714c-4f06-98df-ae171d35f639")
-		(property "Reference" "C9"
-			(at 69.85 73.6599 0)
+		(uuid "3f46ec71-78fb-4144-8fac-3879f80a73b2")
+		(property "Reference" "C8"
+			(at 105.41 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5300,7 +5391,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 69.85 76.1999 0)
+			(at 105.41 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5310,8 +5401,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 67.31 74.93 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 102.87 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5321,8 +5412,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 67.31 74.93 0)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/TAIYO_YUDEN_03-08-2024_MAJCU168BB7104KTEA01_SS.pdf"
+			(at 102.87 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5333,7 +5424,18 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 67.31 64.77 0)
+			(at 102.87 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/TAIYO-YUDEN/MAJCU168BB7104KTEA01?qs=ZcfC38r4PovJ4zMRJqa98Q%3D%3D "
+			(at 102.87 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5344,95 +5446,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "f82b8ff7-3e40-477f-9993-dc7fd2bf8182")
+			(uuid "48675724-32d2-40d6-8de0-26b8ea563353")
 		)
 		(pin "2"
-			(uuid "121b9775-7970-4a95-9df2-6d15604efa38")
+			(uuid "6c46e026-e8fd-4174-8ae2-4ca1d0d40af0")
 		)
 		(instances
 			(project "STEERINGWHEEL_BUTTONS"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "C9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 81.28 38.1 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5c56a254-faf8-451e-a91c-7ef925a968d3")
-		(property "Reference" "R20"
-			(at 81.28 33.02 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 81.28 35.56 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 81.28 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 81.28 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 81.28 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "01e03e08-eb3b-4f3e-a9a5-8a909bfeb9db")
-		)
-		(pin "1"
-			(uuid "87a6f5a2-ef80-4a00-97cc-61fe0c28d179")
-		)
-		(instances
-			(project "STEERINGWHEEL_BUTTONS"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "R20")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -5440,7 +5462,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 80.01 97.79 0)
+		(at 82.55 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5448,10 +5470,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "67fd9f37-f433-4354-b296-9177c0d86d31")
 		(property "Reference" "#PWR09"
-			(at 80.01 101.6 0)
+			(at 82.55 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5462,7 +5483,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 80.01 92.71 0)
+			(at 82.296 94.996 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5472,7 +5493,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 97.79 0)
+			(at 82.55 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5483,7 +5504,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 97.79 0)
+			(at 82.55 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5494,7 +5515,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 80.01 97.79 0)
+			(at 82.55 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5511,6 +5532,99 @@
 			(project "STEERINGWHEEL_BUTTONS"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 102.87 39.37 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6cfc28f5-e60d-4e56-959d-e708bbb0fcf8")
+		(property "Reference" "C11"
+			(at 105.41 38.0999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100n"
+			(at 105.41 40.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 102.87 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/TAIYO_YUDEN_03-08-2024_MAJCU168BB7104KTEA01_SS.pdf"
+			(at 102.87 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 102.87 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/TAIYO-YUDEN/MAJCU168BB7104KTEA01?qs=ZcfC38r4PovJ4zMRJqa98Q%3D%3D "
+			(at 102.87 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a89f1b07-5df4-4674-a175-e9b605024857")
+		)
+		(pin "2"
+			(uuid "8720c076-eb53-4316-a12e-065c378d66c3")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -5596,84 +5710,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 64.77 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6f311f43-d2c1-4ef0-a57e-e30c8a5b4bf7")
-		(property "Reference" "#PWR032"
-			(at 64.77 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 64.77 67.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 64.77 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 64.77 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 64.77 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "402a5a30-6786-4861-9182-2f444f7f661f")
-		)
-		(instances
-			(project "STEERINGWHEEL_BUTTONS"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "#PWR032")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
 		(at 92.71 121.92 90)
 		(unit 1)
@@ -5705,7 +5741,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 92.71 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -5716,7 +5752,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf?_gl=1*r53b96*_gcl_au*MTU0NDA3MzI3Ni4xNzk2MzMwMDExLjEyMjk4MTAwNTYuMTc5NjU5NTAwOC4xNzk2NTk1MDA4*_ga*Njk3NDQ5NzUyLjE3OTYzMzAwMTE.*_ga_15W4STQT4T*czE3OTY1OTMyOTYkbzMkZzEkdDE3OTY1OTUwOTckajYwJGwwJGgw"
 			(at 92.71 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -5729,6 +5765,17 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 92.71 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/603-RC0603FR-0710KL"
+			(at 92.71 121.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5754,174 +5801,12 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 87.63 83.82 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "77485453-b0ab-49fc-a1af-62b76c129b8c")
-		(property "Reference" "R9"
-			(at 87.63 78.74 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 87.63 81.28 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 87.63 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 87.63 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5df92e78-201e-44fa-949d-c545d3b4bdd8")
-		)
-		(pin "1"
-			(uuid "74bcb190-4fd8-4982-a6e4-6dfdcca1515f")
-		)
-		(instances
-			(project "STEERINGWHEEL_BUTTONS"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 97.79 88.9 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "794d48c1-2288-4509-b723-f16f0c02b494")
-		(property "Reference" "C8"
-			(at 100.33 87.6299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100n"
-			(at 100.33 90.1699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 97.79 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.79 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 97.79 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c4c72ee9-4252-496c-b826-b3a725564d9d")
-		)
-		(pin "2"
-			(uuid "8cf405c5-2a40-4f17-b5b9-00c41faf276e")
-		)
-		(instances
-			(project "STEERINGWHEEL_BUTTONS"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "C8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
 		(at 240.03 113.03 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -6003,7 +5888,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 80.01 100.33 0)
+		(at 82.55 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6012,9 +5897,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "7d1eaa15-4718-4250-9aad-3190ad72302b")
-		(property "Reference" "R4"
-			(at 82.55 99.0599 0)
+		(uuid "7cc8d11e-310f-4f0e-a378-82e963039fbd")
+		(property "Reference" "R19"
+			(at 85.09 30.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6025,7 +5910,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 82.55 101.5999 0)
+			(at 85.09 33.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6035,8 +5920,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 80.01 100.33 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 82.55 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6046,8 +5931,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 80.01 100.33 0)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf?_gl=1*r53b96*_gcl_au*MTU0NDA3MzI3Ni4xNzk2MzMwMDExLjEyMjk4MTAwNTYuMTc5NjU5NTAwOC4xNzk2NTk1MDA4*_ga*Njk3NDQ5NzUyLjE3OTYzMzAwMTE.*_ga_15W4STQT4T*czE3OTY1OTMyOTYkbzMkZzEkdDE3OTY1OTUwOTckajYwJGwwJGgw"
+			(at 82.55 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6058,7 +5943,111 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 80.01 100.33 0)
+			(at 82.55 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/603-RC0603FR-0710KL"
+			(at 82.55 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "54231f25-337e-4e86-9385-dbd0dac22586")
+		)
+		(pin "2"
+			(uuid "ee4e27f0-a3c1-4fbb-b1a4-0713eb0a4268")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 82.55 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7d1eaa15-4718-4250-9aad-3190ad72302b")
+		(property "Reference" "R4"
+			(at 85.09 100.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 85.09 102.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 82.55 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf?_gl=1*r53b96*_gcl_au*MTU0NDA3MzI3Ni4xNzk2MzMwMDExLjEyMjk4MTAwNTYuMTc5NjU5NTAwOC4xNzk2NTk1MDA4*_ga*Njk3NDQ5NzUyLjE3OTYzMzAwMTE.*_ga_15W4STQT4T*czE3OTY1OTMyOTYkbzMkZzEkdDE3OTY1OTUwOTckajYwJGwwJGgw"
+			(at 82.55 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 82.55 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/603-RC0603FR-0710KL"
+			(at 82.55 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6085,18 +6074,17 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 80.01 134.62 90)
+		(at 40.64 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7ed190aa-0ca8-49ee-84dd-bc372e5d53d2")
 		(property "Reference" "J5"
-			(at 80.01 137.16 90)
+			(at 37.846 103.886 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6106,17 +6094,18 @@
 			)
 		)
 		(property "Value" "Conn_01x03_Pin"
-			(at 80.01 139.7 90)
+			(at 35.814 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
 		(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x03_P4.2mm_D0.65mm_OD1.7mm_Relief"
-			(at 80.01 134.62 0)
+			(at 40.64 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6127,7 +6116,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 134.62 0)
+			(at 40.64 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6138,7 +6127,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 80.01 134.62 0)
+			(at 40.64 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6161,6 +6150,316 @@
 			(project "STEERINGWHEEL_BUTTONS"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
 					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 102.87 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8236dde7-793d-4653-a73b-0ef3149dd4f9")
+		(property "Reference" "#PWR032"
+			(at 102.87 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 102.87 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 102.87 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 102.87 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1585b331-061b-454b-8896-13f2c1811fd7")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 49.53 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9196c618-3bf9-418f-b561-9583c29ab256")
+		(property "Reference" "#PWR036"
+			(at 49.53 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 49.53 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 49.53 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 49.53 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a046a952-55d4-42b4-8688-81e5454c9def")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 82.55 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "930a9d94-a86c-4457-a151-7a8a138ee07e")
+		(property "Reference" "#PWR029"
+			(at 82.55 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 82.296 41.656 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 82.55 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 82.55 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8f7e238a-d717-4f5c-9d29-665f11e540de")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 82.55 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9621fdc7-831f-41b2-a2d0-83d8335f3921")
+		(property "Reference" "#PWR025"
+			(at 82.55 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 82.296 77.216 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 82.55 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 82.55 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f548bf27-62be-46bc-982d-80f60cc9cbb9")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -6245,6 +6544,294 @@
 		)
 	)
 	(symbol
+		(lib_id "Power_Protection:SP0505BAHT")
+		(at 49.53 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9b92fd55-ac27-4158-bf0e-c67f8dfea27f")
+		(property "Reference" "D11"
+			(at 58.42 59.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SP0505BAHTG"
+			(at 58.42 62.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6_Handsoldering"
+			(at 57.15 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf"
+			(at 52.705 57.785 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS Diode Array, 5.5V Standoff, 5 Channels, SOT-23-6 package"
+			(at 49.53 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "576-SP0505BAHTG"
+			(at 49.53 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/ProductDetail/Littelfuse/SP0505BAHTG?qs=%2FvxM1TNbkdRUGqLTdRy61Q%3D%3D&srsltid=AfmBOopRYknGECh1WAu02ufZThsttiqOmEC2ze6mgyeVzi5KCfqH2ZtC"
+			(at 49.53 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "866fa6a2-82eb-40c9-9444-178310510f3c")
+		)
+		(pin "4"
+			(uuid "843a2903-1d83-4700-b4c5-d2f97ea2abdd")
+		)
+		(pin "2"
+			(uuid "5d8faed1-de03-42a7-b15f-0eeb32c108e1")
+		)
+		(pin "5"
+			(uuid "24d46fd0-8c65-4828-9c65-8a344fb2b24a")
+		)
+		(pin "3"
+			(uuid "8db9c6a6-cfc6-40f4-9812-4baa8a20ef5b")
+		)
+		(pin "6"
+			(uuid "52f434ef-afee-4632-820a-939a40769553")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "D11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 82.55 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a4dded53-96ba-4d73-9ba6-999f8aa9715b")
+		(property "Reference" "R17"
+			(at 85.09 46.9899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 85.09 49.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 82.55 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf?_gl=1*r53b96*_gcl_au*MTU0NDA3MzI3Ni4xNzk2MzMwMDExLjEyMjk4MTAwNTYuMTc5NjU5NTAwOC4xNzk2NTk1MDA4*_ga*Njk3NDQ5NzUyLjE3OTYzMzAwMTE.*_ga_15W4STQT4T*czE3OTY1OTMyOTYkbzMkZzEkdDE3OTY1OTUwOTckajYwJGwwJGgw"
+			(at 82.55 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 82.55 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/603-RC0603FR-0710KL"
+			(at 82.55 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1824e6a8-851f-42dd-be42-dba5cc62cc24")
+		)
+		(pin "2"
+			(uuid "6213a568-178b-4fb5-a5e9-a3c0077e8c8f")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 49.53 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a6d0ee23-7922-4fbf-8c3f-2ee60d235eac")
+		(property "Reference" "#PWR037"
+			(at 49.53 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 49.53 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 49.53 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 49.53 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd02fcec-f247-47e0-89c2-5aba46265436")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 181.61 55.88 0)
 		(unit 1)
@@ -6317,6 +6904,97 @@
 			(project "STEERINGWHEEL_BUTTONS"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
 					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 92.71 34.29 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ad0c3c8e-8e7a-4d28-920c-511b31df3bd7")
+		(property "Reference" "R20"
+			(at 92.71 29.21 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 92.71 31.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 92.71 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf?_gl=1*r53b96*_gcl_au*MTU0NDA3MzI3Ni4xNzk2MzMwMDExLjEyMjk4MTAwNTYuMTc5NjU5NTAwOC4xNzk2NTk1MDA4*_ga*Njk3NDQ5NzUyLjE3OTYzMzAwMTE.*_ga_15W4STQT4T*czE3OTY1OTMyOTYkbzMkZzEkdDE3OTY1OTUwOTckajYwJGwwJGgw"
+			(at 92.71 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 92.71 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/603-RC0603FR-0710KL"
+			(at 92.71 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "46d8dcae-891e-48eb-9f5a-81c3a044f678")
+		)
+		(pin "1"
+			(uuid "40b4db28-6779-4300-bb0b-ccd08255602f")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -6428,8 +7106,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 44.45 48.26 0)
+		(lib_id "Device:R_Small")
+		(at 92.71 50.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6438,9 +7116,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "bc89bfb5-d5e5-4ce2-9e45-ae2ef9be467f")
-		(property "Reference" "#PWR029"
-			(at 44.45 52.07 0)
+		(uuid "b5382a5d-b8d1-44b6-8fae-60d8216f390b")
+		(property "Reference" "R18"
+			(at 92.71 45.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 92.71 48.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 92.71 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6450,18 +7148,8 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 44.45 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 44.45 48.26 0)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf?_gl=1*r53b96*_gcl_au*MTU0NDA3MzI3Ni4xNzk2MzMwMDExLjEyMjk4MTAwNTYuMTc5NjU5NTAwOC4xNzk2NTk1MDA4*_ga*Njk3NDQ5NzUyLjE3OTYzMzAwMTE.*_ga_15W4STQT4T*czE3OTY1OTMyOTYkbzMkZzEkdDE3OTY1OTUwOTckajYwJGwwJGgw"
+			(at 92.71 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6471,8 +7159,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 44.45 48.26 0)
+		(property "Description" "Resistor, small symbol"
+			(at 92.71 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6482,8 +7170,113 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 44.45 48.26 0)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/603-RC0603FR-0710KL"
+			(at 92.71 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1d053c96-4c1f-4039-9327-99a4e6579e55")
+		)
+		(pin "1"
+			(uuid "fb762dd9-1eb4-49bd-8773-ce1a032d44f0")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power_Protection:SP0505BAHT")
+		(at 49.53 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b9d2442f-87bb-4b31-a7fc-b5694ba5d15d")
+		(property "Reference" "D12"
+			(at 58.42 115.5699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SP0505BAHTG"
+			(at 58.42 118.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6_Handsoldering"
+			(at 57.15 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf"
+			(at 52.705 113.665 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS Diode Array, 5.5V Standoff, 5 Channels, SOT-23-6 package"
+			(at 49.53 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "576-SP0505BAHTG"
+			(at 49.53 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/ProductDetail/Littelfuse/SP0505BAHTG?qs=%2FvxM1TNbkdRUGqLTdRy61Q%3D%3D&srsltid=AfmBOopRYknGECh1WAu02ufZThsttiqOmEC2ze6mgyeVzi5KCfqH2ZtC"
+			(at 49.53 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6494,12 +7287,105 @@
 			)
 		)
 		(pin "1"
-			(uuid "0d7ed016-51ff-42a2-b0e8-2e2822589b73")
+			(uuid "3a1576af-124a-4e85-9bcf-4d00dc7f6e41")
+		)
+		(pin "4"
+			(uuid "1c80eb7e-570b-4fe2-8ed5-5c0fa59759ba")
+		)
+		(pin "2"
+			(uuid "5b7b3fd6-e9a3-45a9-9d93-202031d52bb5")
+		)
+		(pin "5"
+			(uuid "fd305783-b9a8-4dc2-bc45-f7b2511211e3")
+		)
+		(pin "3"
+			(uuid "14720346-775f-4572-a73c-4efef4b05e11")
+		)
+		(pin "6"
+			(uuid "fd39188e-f27a-4622-98be-a3288d9d1cd5")
 		)
 		(instances
 			(project "STEERINGWHEEL_BUTTONS"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "#PWR029")
+					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 102.87 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bac6cacc-695f-4693-a4b7-3496a17c287c")
+		(property "Reference" "#PWR035"
+			(at 102.87 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 102.87 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 102.87 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 102.87 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "84c0be79-1d4a-4e97-91f2-e214d3f0dd77")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -6624,7 +7510,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 100.33 107.95 180)
+		(at 102.87 109.22 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6635,7 +7521,7 @@
 		(fields_autoplaced yes)
 		(uuid "cf73b398-eca4-4660-adb9-d0bc634aa8a0")
 		(property "Reference" "C7"
-			(at 102.87 106.6799 0)
+			(at 105.41 107.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6646,7 +7532,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 102.87 109.2199 0)
+			(at 105.41 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6656,8 +7542,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 100.33 107.95 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 102.87 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6667,8 +7553,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 100.33 107.95 0)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/TAIYO_YUDEN_03-08-2024_MAJCU168BB7104KTEA01_SS.pdf"
+			(at 102.87 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6679,7 +7565,18 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 100.33 97.79 0)
+			(at 102.87 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/TAIYO-YUDEN/MAJCU168BB7104KTEA01?qs=ZcfC38r4PovJ4zMRJqa98Q%3D%3D "
+			(at 102.87 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6705,8 +7602,101 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 82.55 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d3932f49-4480-48fa-b225-f5337e35d7e5")
+		(property "Reference" "R8"
+			(at 85.09 82.5499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 85.09 85.0899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 82.55 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf?_gl=1*r53b96*_gcl_au*MTU0NDA3MzI3Ni4xNzk2MzMwMDExLjEyMjk4MTAwNTYuMTc5NjU5NTAwOC4xNzk2NTk1MDA4*_ga*Njk3NDQ5NzUyLjE3OTYzMzAwMTE.*_ga_15W4STQT4T*czE3OTY1OTMyOTYkbzMkZzEkdDE3OTY1OTUwOTckajYwJGwwJGgw"
+			(at 82.55 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 82.55 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/603-RC0603FR-0710KL"
+			(at 82.55 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a865a21f-1bd4-4695-8ab4-1523050a0fec")
+		)
+		(pin "2"
+			(uuid "5577d890-c14e-4a71-be0a-5b5f62c3d6a7")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
-		(at 35.56 93.98 270)
+		(at 44.45 40.64 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6717,7 +7707,7 @@
 		(fields_autoplaced yes)
 		(uuid "d6564753-9053-48d4-a4f6-067235008213")
 		(property "Reference" "#PWR010"
-			(at 29.21 93.98 0)
+			(at 44.45 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6728,7 +7718,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 31.75 93.9799 90)
+			(at 46.99 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6739,7 +7729,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 35.56 93.98 0)
+			(at 44.45 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6750,7 +7740,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 35.56 93.98 0)
+			(at 44.45 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6761,7 +7751,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 35.56 93.98 0)
+			(at 44.45 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6778,6 +7768,83 @@
 			(project "STEERINGWHEEL_BUTTONS"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
 					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 82.55 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dcc81c7d-4a68-4752-8808-6cc0c81ae9b9")
+		(property "Reference" "#PWR027"
+			(at 82.55 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 82.296 59.436 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 82.55 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 82.55 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "34691e06-13c1-46d7-af22-88d0dc27656e")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -6817,7 +7884,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 82.55 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -6828,7 +7895,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf?_gl=1*r53b96*_gcl_au*MTU0NDA3MzI3Ni4xNzk2MzMwMDExLjEyMjk4MTAwNTYuMTc5NjU5NTAwOC4xNzk2NTk1MDA4*_ga*Njk3NDQ5NzUyLjE3OTYzMzAwMTE.*_ga_15W4STQT4T*czE3OTY1OTMyOTYkbzMkZzEkdDE3OTY1OTUwOTckajYwJGwwJGgw"
 			(at 82.55 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -6850,6 +7917,17 @@
 				)
 			)
 		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/603-RC0603FR-0710KL"
+			(at 82.55 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b98f1221-e29e-4f32-85bc-4414162a56f9")
 		)
@@ -6860,84 +7938,6 @@
 			(project "STEERINGWHEEL_BUTTONS"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
 					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 46.99 64.77 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dec72aeb-f872-4374-abee-8aea55cf5ba9")
-		(property "Reference" "#PWR027"
-			(at 46.99 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 46.99 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 46.99 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 46.99 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 46.99 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ae29c4e8-3611-4906-9fd6-e4c14977fc1b")
-		)
-		(instances
-			(project "STEERINGWHEEL_BUTTONS"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -7022,174 +8022,18 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 91.44 46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f0a39503-4b1a-4ee7-bc58-c3cc94c61ec8")
-		(property "Reference" "#PWR031"
-			(at 91.44 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 91.44 52.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 91.44 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 91.44 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4fe4b8f1-f2e9-436b-9e42-8a4aaab81561")
-		)
-		(instances
-			(project "STEERINGWHEEL_BUTTONS"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "#PWR031")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 71.12 33.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f6c289b4-12d8-4670-9d87-007bbdb4df06")
-		(property "Reference" "#PWR030"
-			(at 71.12 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 71.12 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 71.12 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 71.12 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3cbe26cf-994b-4d67-9c07-ebaae42ead88")
-		)
-		(instances
-			(project "STEERINGWHEEL_BUTTONS"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "#PWR030")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 41.91 104.14 90)
+		(at 38.1 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fef4e5fd-02f5-488e-829a-55a0d8db489f")
 		(property "Reference" "J4"
-			(at 43.18 106.68 90)
+			(at 35.56 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7199,7 +8043,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_Pin"
-			(at 43.18 109.22 90)
+			(at 33.02 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7209,7 +8053,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x04_P4.2mm_D0.65mm_OD1.7mm_Relief"
-			(at 41.91 104.14 0)
+			(at 38.1 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7220,7 +8064,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 104.14 0)
+			(at 38.1 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7231,7 +8075,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 41.91 104.14 0)
+			(at 38.1 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

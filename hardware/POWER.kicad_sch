@@ -4577,7 +4577,7 @@
 				)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/TAIYO-YUDEN/MAJCU168BB7104KTEA01?qs=ZcfC38r4PovJ4zMRJqa98Q%3D%3D"
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/TAIYO-YUDEN/MAJCU168BB7104KTEA01?qs=ZcfC38r4PovJ4zMRJqa98Q%3D%3D "
 			(at 214.63 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4723,7 +4723,7 @@
 				)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/Murata-Electronics/ZRA21CR61E226ME01L?qs=B6kkDfuK7%2FC%252ByJzKLIUJNg%3D%3D"
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/Murata-Electronics/ZRA21CR61E226ME01L?qs=B6kkDfuK7%2FC%252ByJzKLIUJNg%3D%3D "
 			(at 243.84 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -5298,7 +5298,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 			(at 163.83 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -5309,7 +5309,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.pl/datasheet/3/76/4/ZRA21CR61E226ME01_01A.pdf"
+		(property "Datasheet" "https://www.yuden.co.jp/productdata/catalog/mlcc02_e.pdf"
 			(at 163.83 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -5364,7 +5364,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "81-ZRA21CR61E226ME1L"
+		(property "Mouser Part Number" "963-GMK325BJ226MM-P"
 			(at 163.83 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -5375,7 +5375,7 @@
 				)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/Murata-Electronics/ZRA21CR61E226ME01L?qs=B6kkDfuK7%2FC%252ByJzKLIUJNg%3D%3D"
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/TAIYO-YUDEN/GMK325BJ226MM-P?qs=Zy5V7Kj3rCUIOEmi54lk%252BQ%3D%3D"
 			(at 163.83 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -5479,7 +5479,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -6096,7 +6096,7 @@
 				)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/TAIYO-YUDEN/MAJCU168BB7104KTEA01?qs=ZcfC38r4PovJ4zMRJqa98Q%3D%3D"
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/TAIYO-YUDEN/MAJCU168BB7104KTEA01?qs=ZcfC38r4PovJ4zMRJqa98Q%3D%3D "
 			(at 175.26 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -6503,7 +6503,7 @@
 				)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/Murata-Electronics/ZRA21CR61E226ME01L?qs=B6kkDfuK7%2FC%252ByJzKLIUJNg%3D%3D"
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/Murata-Electronics/ZRA21CR61E226ME01L?qs=B6kkDfuK7%2FC%252ByJzKLIUJNg%3D%3D "
 			(at 254 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -6711,7 +6711,7 @@
 				)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/Murata-Electronics/ZRA21CR61E226ME01L?qs=B6kkDfuK7%2FC%252ByJzKLIUJNg%3D%3D"
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/Murata-Electronics/ZRA21CR61E226ME01L?qs=B6kkDfuK7%2FC%252ByJzKLIUJNg%3D%3D "
 			(at 233.68 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7110,7 +7110,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -7443,7 +7443,7 @@
 				)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/TAIYO-YUDEN/MAJCU168BB7104KTEA01?qs=ZcfC38r4PovJ4zMRJqa98Q%3D%3D"
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/TAIYO-YUDEN/MAJCU168BB7104KTEA01?qs=ZcfC38r4PovJ4zMRJqa98Q%3D%3D "
 			(at 134.62 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -7666,7 +7666,7 @@
 				)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/TAIYO-YUDEN/MAJCU168BB7104KTEA01?qs=ZcfC38r4PovJ4zMRJqa98Q%3D%3D"
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/TAIYO-YUDEN/MAJCU168BB7104KTEA01?qs=ZcfC38r4PovJ4zMRJqa98Q%3D%3D "
 			(at 160.02 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -7935,7 +7935,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -8954,7 +8954,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -9083,7 +9083,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -9211,7 +9211,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -9480,7 +9480,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
+		(property "Datasheet" "https://www.mouser.pl/datasheet/3/76/4/ZRA21CR61E226ME01_01A.pdf"
 			(at 170.18 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -9512,7 +9512,7 @@
 				)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/Murata-Electronics/ZRA21CR61E226ME01L?qs=B6kkDfuK7%2FC%252ByJzKLIUJNg%3D%3D"
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/Murata-Electronics/ZRA21CR61E226ME01L?qs=B6kkDfuK7%2FC%252ByJzKLIUJNg%3D%3D "
 			(at 170.18 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -9724,7 +9724,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_4x5.8"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 			(at 105.41 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9735,7 +9735,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.pl/datasheet/2/293/e_ucm-2399683.pdf"
+		(property "Datasheet" "https://www.yuden.co.jp/productdata/catalog/mlcc02_e.pdf"
 			(at 105.41 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9757,7 +9757,7 @@
 				)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/ProductDetail/Nichicon/UCM1V220MCL1GS?qs=DSgADHjnLTmugNSFk50cwA%3D%3D"
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/TAIYO-YUDEN/GMK325BJ226MM-P?qs=Zy5V7Kj3rCUIOEmi54lk%252BQ%3D%3D"
 			(at 105.41 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9789,8 +9789,9 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "963-GMK325BJ226MM-P"
 			(at 105.41 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9867,7 +9868,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_4x5.8"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 			(at 85.09 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9878,7 +9879,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.pl/datasheet/2/293/e_ucm-2399683.pdf"
+		(property "Datasheet" "https://www.yuden.co.jp/productdata/catalog/mlcc02_e.pdf"
 			(at 85.09 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9900,7 +9901,7 @@
 				)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/ProductDetail/Nichicon/UCM1V220MCL1GS?qs=DSgADHjnLTmugNSFk50cwA%3D%3D"
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/TAIYO-YUDEN/GMK325BJ226MM-P?qs=Zy5V7Kj3rCUIOEmi54lk%252BQ%3D%3D"
 			(at 85.09 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9932,8 +9933,9 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "963-GMK325BJ226MM-P"
 			(at 85.09 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9942,8 +9944,9 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "TAYIO YUDEN"
 			(at 85.09 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10265,7 +10268,7 @@
 				)
 			)
 		)
-		(property "Mouser Price/Stock" "https://eu.mouser.com/ProductDetail/Micro-Commercial-Components-MCC/MMXhttps://www.mouser.pl/pl/ProductDetail/onsemi/SZMM3Z9V1T1G?qs=PJJcWtbOkNWOE7SiPfniZQ%3D%3DZ5239B-TP?qs=ZNK0BnemlqF4shEFWztjGQ%3D%3D"
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/onsemi/SZMM3Z9V1T1G?qs=PJJcWtbOkNWOE7SiPfniZQ%3D%3D "
 			(at 74.93 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10529,7 +10532,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MFU0805FF00500P500"
+		(property "Value" "0ZCF0075AF2C"
 			(at 46.99 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10540,7 +10543,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+		(property "Footprint" "Fuse:Fuse_2920_7451Metric_Pad2.10x5.45mm_HandSolder"
 			(at 48.26 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -10552,7 +10555,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28747/mfuserie.pdf"
+		(property "Datasheet" "https://www.mouser.pl/datasheet/3/191/1/ds_cp_0zcf_series.pdf"
 			(at 49.53 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10585,7 +10588,7 @@
 				)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/Vishay-Beyschlag/MFU0805FF00500P100?qs=oI046glRuru%2F1tLHYz8V8Q%3D%3D"
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/Bel-Fuse/0ZCF0075AF2C?qs=SRYZG9HaIQ12ENpp9Tl5lQ%3D%3D"
 			(at 49.53 52.07 0)
 			(hide yes)
 			(show_name no)
