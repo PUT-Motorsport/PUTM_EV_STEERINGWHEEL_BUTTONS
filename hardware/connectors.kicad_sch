@@ -1006,6 +1006,351 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Power_Protection:SP0503BAHT"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 5.715 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SP0503BAHT"
+				(at 5.715 0.635 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-143"
+				(at 5.715 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf"
+				(at 3.175 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "TVS Diode Array, 5.5V Standoff, 3 Channels, SOT-143 package"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "usb esd protection suppression transient"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?143*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SP0503BAHT_0_0"
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "SP0503BAHT_0_1"
+				(rectangle
+					(start -4.445 2.54)
+					(end 4.445 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.302 1.016) (xy -3.302 1.27) (xy -1.905 1.27) (xy -1.778 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 -1.27) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -1.905 0) (xy -3.175 0) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -1.27)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.27) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.27) (xy -0.762 1.27) (xy -0.762 1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 0) (xy -0.635 0) (xy 0 1.27) (xy 0.635 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 1.016) (xy 1.778 1.27) (xy 3.175 1.27) (xy 3.302 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy 1.905 0) (xy 3.175 0) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SP0503BAHT_1_1"
+				(pin passive line
+					(at -2.54 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Power_Protection:SP0505BAHT"
 			(pin_names
 				(hide yes)
@@ -2518,10 +2863,6 @@
 		(uuid "22173330-8a23-4139-94d5-83cd55df8047")
 	)
 	(no_connect
-		(at 44.45 111.76)
-		(uuid "32d51112-e8b6-4ec9-8680-c5a5c1e92281")
-	)
-	(no_connect
 		(at 209.55 52.07)
 		(uuid "8a437f58-5c4b-4888-af59-c2adda3bf113")
 	)
@@ -2534,29 +2875,17 @@
 		(uuid "a046ef4d-5cd1-42e0-85b0-fa9b433bd095")
 	)
 	(no_connect
-		(at 46.99 111.76)
-		(uuid "b34d85c4-491c-48b5-8721-c955437b64b6")
-	)
-	(no_connect
-		(at 54.61 55.88)
-		(uuid "b9859e0e-cca0-4cff-9274-22ad24144fc4")
-	)
-	(no_connect
-		(at 52.07 55.88)
-		(uuid "ba7abfb9-2020-493f-aed1-8e0613f8561e")
-	)
-	(no_connect
 		(at 232.41 52.07)
 		(uuid "fb7a0602-1d7e-4c34-a66a-9bb7a743f896")
 	)
 	(bus_entry
-		(at 248.92 102.87)
-		(size -2.54 2.54)
+		(at 242.57 101.6)
+		(size 2.54 -2.54)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1d78eb02-f90f-410b-92fe-74158540092f")
+		(uuid "6a77c74e-1a21-4f3d-99b3-c11786f94fd0")
 	)
 	(bus_entry
 		(at 247.65 57.15)
@@ -2595,13 +2924,13 @@
 		(uuid "a0e47ad9-9196-41ae-9733-2b1a22449b2a")
 	)
 	(bus_entry
-		(at 250.19 102.87)
-		(size -2.54 2.54)
+		(at 245.11 101.6)
+		(size 2.54 -2.54)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d1f4a8d7-7a83-4f0c-8eac-8e5b1089d150")
+		(uuid "c070365a-4dad-447c-9bf4-995cf48b50a9")
 	)
 	(wire
 		(pts
@@ -2612,16 +2941,6 @@
 			(type default)
 		)
 		(uuid "00241144-8fb0-474a-acf1-25a1f965ea06")
-	)
-	(wire
-		(pts
-			(xy 247.65 105.41) (xy 247.65 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01f4d0e9-5605-4a32-bb39-5a67ada2326e")
 	)
 	(wire
 		(pts
@@ -2665,7 +2984,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 107.95) (xy 240.03 96.52)
+			(xy 240.03 96.52) (xy 240.03 107.95)
 		)
 		(stroke
 			(width 0)
@@ -2685,16 +3004,6 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 105.41) (xy 242.57 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18da323f-e92b-4327-880a-d9ae516442ec")
-	)
-	(wire
-		(pts
 			(xy 232.41 44.45) (xy 247.65 44.45)
 		)
 		(stroke
@@ -2702,6 +3011,16 @@
 			(type default)
 		)
 		(uuid "193566fb-7be7-41df-bd9d-dbdfce460f01")
+	)
+	(wire
+		(pts
+			(xy 245.11 101.6) (xy 245.11 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c468a48-f1a0-464b-9963-78f8e29997ed")
 	)
 	(wire
 		(pts
@@ -2735,7 +3054,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 66.04) (xy 49.53 71.12)
+			(xy 46.99 66.04) (xy 46.99 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2945,7 +3264,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 121.92) (xy 49.53 128.27)
+			(xy 52.07 121.92) (xy 52.07 128.27)
 		)
 		(stroke
 			(width 0)
@@ -2972,16 +3291,6 @@
 			(type default)
 		)
 		(uuid "6c9933de-099c-4fc2-8aaf-1956d0c9c96b")
-	)
-	(wire
-		(pts
-			(xy 245.11 107.95) (xy 247.65 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6dd6c10b-b04c-45e9-a129-e73ac747f59a")
 	)
 	(wire
 		(pts
@@ -3225,6 +3534,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 101.6) (xy 242.57 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5271fb5-075e-4af3-a61f-5a9776f4e4fa")
+	)
+	(wire
+		(pts
 			(xy 95.25 68.58) (xy 102.87 68.58)
 		)
 		(stroke
@@ -3355,7 +3674,7 @@
 	)
 	(bus
 		(pts
-			(xy 248.92 102.87) (xy 257.81 102.87)
+			(xy 245.11 99.06) (xy 254 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3392,16 +3711,6 @@
 			(type default)
 		)
 		(uuid "c4eb6ccf-654f-4a06-b19e-b9c99a4b84b6")
-	)
-	(wire
-		(pts
-			(xy 242.57 105.41) (xy 246.38 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c523d49b-b523-4a36-94e5-997e6fd38223")
 	)
 	(wire
 		(pts
@@ -3684,7 +3993,7 @@
 		(uuid "028e0bcb-fc7c-4e21-9ae9-1f7be5ebfc7b")
 	)
 	(label "CAN.L"
-		(at 242.57 105.41 0)
+		(at 242.57 107.95 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3734,7 +4043,7 @@
 		(uuid "65ff46ff-8b6e-4734-82a7-4c0c80f4794e")
 	)
 	(label "CAN.H"
-		(at 247.65 107.95 0)
+		(at 245.11 107.95 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3901,7 +4210,7 @@
 	)
 	(hierarchical_label "CAN{H L}"
 		(shape input)
-		(at 257.81 102.87 0)
+		(at 254 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5368,6 +5677,106 @@
 		)
 	)
 	(symbol
+		(lib_id "Power_Protection:SP0503BAHT")
+		(at 52.07 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "39cbf4ad-50b4-4d4b-bdad-29a4ffd2a19f")
+		(property "Reference" "D2"
+			(at 58.42 115.5699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SP0503BAHT"
+			(at 58.42 118.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-143_Handsoldering"
+			(at 57.785 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diode-array-spasp050xba-lead-free-green-datasheet?assetguid=15A03DE1-F0C6-457A-95F1-55D449FDD756"
+			(at 55.245 113.665 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS Diode Array, 5.5V Standoff, 3 Channels, SOT-143 package"
+			(at 52.07 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/Littelfuse/SP0503BAHTG?qs=uD%2FdkN7XIa0NTYXwHdELYA%3D%3D "
+			(at 52.07 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "feea5755-b93e-4849-a901-91deb2d5bf01")
+		)
+		(pin "1"
+			(uuid "742ddb21-ffb1-48b2-8334-afcdf3f3e51f")
+		)
+		(pin "3"
+			(uuid "82677ee3-9c43-44a1-9e8c-c0aad25c4337")
+		)
+		(pin "4"
+			(uuid "69e8f43a-0c27-43e6-8f68-bd2c0f382418")
+		)
+		(instances
+			(project "STEERINGWHEEL_BUTTONS"
+				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 102.87 91.44 180)
 		(unit 1)
@@ -6235,7 +6644,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 49.53 128.27 0)
+		(at 52.07 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6246,7 +6655,7 @@
 		(fields_autoplaced yes)
 		(uuid "9196c618-3bf9-418f-b561-9583c29ab256")
 		(property "Reference" "#PWR036"
-			(at 49.53 134.62 0)
+			(at 52.07 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6257,7 +6666,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 49.53 133.35 0)
+			(at 52.07 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6267,7 +6676,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 49.53 128.27 0)
+			(at 52.07 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6278,7 +6687,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 128.27 0)
+			(at 52.07 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6289,7 +6698,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 49.53 128.27 0)
+			(at 52.07 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6544,8 +6953,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SP0505BAHT")
-		(at 49.53 60.96 0)
+		(lib_id "Power_Protection:SP0503BAHT")
+		(at 46.99 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6554,9 +6963,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9b92fd55-ac27-4158-bf0e-c67f8dfea27f")
-		(property "Reference" "D11"
-			(at 58.42 59.6899 0)
+		(uuid "9b497946-adb9-434f-b493-e03c6d33fec8")
+		(property "Reference" "D1"
+			(at 53.34 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6566,8 +6975,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SP0505BAHTG"
-			(at 58.42 62.2299 0)
+		(property "Value" "SP0503BAHT"
+			(at 53.34 62.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6577,8 +6986,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6_Handsoldering"
-			(at 57.15 62.23 0)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-143_Handsoldering"
+			(at 52.705 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6589,8 +6998,8 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf"
-			(at 52.705 57.785 0)
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diode-array-spasp050xba-lead-free-green-datasheet?assetguid=15A03DE1-F0C6-457A-95F1-55D449FDD756"
+			(at 50.165 57.785 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6600,8 +7009,8 @@
 				)
 			)
 		)
-		(property "Description" "TVS Diode Array, 5.5V Standoff, 5 Channels, SOT-23-6 package"
-			(at 49.53 60.96 0)
+		(property "Description" "TVS Diode Array, 5.5V Standoff, 3 Channels, SOT-143 package"
+			(at 46.99 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6611,8 +7020,8 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "576-SP0505BAHTG"
-			(at 49.53 60.96 0)
+		(property "Mouser Price/Stock" "https://www.mouser.pl/pl/ProductDetail/Littelfuse/SP0503BAHTG?qs=uD%2FdkN7XIa0NTYXwHdELYA%3D%3D "
+			(at 46.99 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6621,40 +7030,23 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/ProductDetail/Littelfuse/SP0505BAHTG?qs=%2FvxM1TNbkdRUGqLTdRy61Q%3D%3D&srsltid=AfmBOopRYknGECh1WAu02ufZThsttiqOmEC2ze6mgyeVzi5KCfqH2ZtC"
-			(at 49.53 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "866fa6a2-82eb-40c9-9444-178310510f3c")
-		)
-		(pin "4"
-			(uuid "843a2903-1d83-4700-b4c5-d2f97ea2abdd")
 		)
 		(pin "2"
-			(uuid "5d8faed1-de03-42a7-b15f-0eeb32c108e1")
+			(uuid "8c99cfd5-d336-4ee5-96e4-57877b3ac95b")
 		)
-		(pin "5"
-			(uuid "24d46fd0-8c65-4828-9c65-8a344fb2b24a")
+		(pin "1"
+			(uuid "f19063b4-299e-428c-b25d-2bc5e81080d3")
 		)
 		(pin "3"
-			(uuid "8db9c6a6-cfc6-40f4-9812-4baa8a20ef5b")
+			(uuid "67edb968-61cd-476e-b6d3-3d73304c7eee")
 		)
-		(pin "6"
-			(uuid "52f434ef-afee-4632-820a-939a40769553")
+		(pin "4"
+			(uuid "a4bbbe0d-7180-4dab-8f26-0b0c021abdaa")
 		)
 		(instances
 			(project "STEERINGWHEEL_BUTTONS"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "D11")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -6755,7 +7147,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 49.53 71.12 0)
+		(at 46.99 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6766,7 +7158,7 @@
 		(fields_autoplaced yes)
 		(uuid "a6d0ee23-7922-4fbf-8c3f-2ee60d235eac")
 		(property "Reference" "#PWR037"
-			(at 49.53 77.47 0)
+			(at 46.99 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6777,7 +7169,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 49.53 76.2 0)
+			(at 46.99 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6787,7 +7179,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 49.53 71.12 0)
+			(at 46.99 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6798,7 +7190,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 71.12 0)
+			(at 46.99 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6809,7 +7201,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 49.53 71.12 0)
+			(at 46.99 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7191,123 +7583,6 @@
 			(project "STEERINGWHEEL_BUTTONS"
 				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
 					(reference "R18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Power_Protection:SP0505BAHT")
-		(at 49.53 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b9d2442f-87bb-4b31-a7fc-b5694ba5d15d")
-		(property "Reference" "D12"
-			(at 58.42 115.5699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SP0505BAHTG"
-			(at 58.42 118.1099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6_Handsoldering"
-			(at 57.15 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf"
-			(at 52.705 113.665 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "TVS Diode Array, 5.5V Standoff, 5 Channels, SOT-23-6 package"
-			(at 49.53 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" "576-SP0505BAHTG"
-			(at 49.53 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.pl/ProductDetail/Littelfuse/SP0505BAHTG?qs=%2FvxM1TNbkdRUGqLTdRy61Q%3D%3D&srsltid=AfmBOopRYknGECh1WAu02ufZThsttiqOmEC2ze6mgyeVzi5KCfqH2ZtC"
-			(at 49.53 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3a1576af-124a-4e85-9bcf-4d00dc7f6e41")
-		)
-		(pin "4"
-			(uuid "1c80eb7e-570b-4fe2-8ed5-5c0fa59759ba")
-		)
-		(pin "2"
-			(uuid "5b7b3fd6-e9a3-45a9-9d93-202031d52bb5")
-		)
-		(pin "5"
-			(uuid "fd305783-b9a8-4dc2-bc45-f7b2511211e3")
-		)
-		(pin "3"
-			(uuid "14720346-775f-4572-a73c-4efef4b05e11")
-		)
-		(pin "6"
-			(uuid "fd39188e-f27a-4622-98be-a3288d9d1cd5")
-		)
-		(instances
-			(project "STEERINGWHEEL_BUTTONS"
-				(path "/b652b05a-4e3d-4ad1-b032-18886abe7d45/1dfb6bcb-9bbe-4f13-9cff-bc82248ef74a"
-					(reference "D12")
 					(unit 1)
 				)
 			)
